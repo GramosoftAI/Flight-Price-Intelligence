@@ -632,13 +632,13 @@ const flightIntelligenceSchema = {
       "@type": "WebPage",
       "@id": "https://gcrawlai.com/flight-price-intelligence#webpage",
       "url": "https://gcrawlai.com/flight-price-intelligence",
-      "name": "Flight Price Intelligence Software for Airlines",
+      "name": "Google Flights Data Extraction — Flight Price Intelligence Platform | GcrawlAI",
       "inLanguage": "en-IN",
     },
     {
       "@type": "SoftwareApplication",
       "@id": "https://gcrawlai.com/flight-price-intelligence#software",
-      "name": "Flight Price Intelligence",
+      "name": "Google Flights Data Extraction (GcrawlAI Flight Price Intelligence)",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Airline pricing and revenue management",
       "operatingSystem": "Web browser",
@@ -877,9 +877,9 @@ export default function FlightPriceIntelligence() {
   return (
     <div className="fpi-page-wrapper">
       <SEO
-        title="Flight Price Intelligence Software for Airlines & OTAs"
-        description="Compare your airline's fares with competitor flights departing 1 to 10 hours before and after yours in real time. Route benchmarking & OTA parity analytics."
-        keywords="flight price intelligence, airfare monitoring, competitor fare tracking, airline pricing tool, airline revenue management, fare comparison, OTA rate parity"
+        title="Google Flights Data Extraction — Flight Price Intelligence Platform | GcrawlAI"
+        description="Google Flights Data Extraction Platform by GcrawlAI. Compare your airline's fares with competitor flights departing 1 to 10 hours before and after yours in real time."
+        keywords="google flights data extraction, google flights scraper api, flight price intelligence, airfare monitoring, competitor fare tracking, airline pricing tool, airline revenue management, OTA rate parity"
         schema={flightIntelligenceSchema}
       />
 
