@@ -1,7 +1,7 @@
-# ✈️ GcrawlAI Flight Price Intelligence & Competitor Airfare Benchmarking Engine
+# ✈️ Google Flights Data Extraction — Flight Price Intelligence Platform
 
 <p align="center">
-  <strong>Next-Gen Airline Revenue Management, OTA Rate Parity Monitoring & Dynamic Departure Proximity Intelligence</strong>
+  <strong>Real-Time Google Flights Data Extraction Platform, Competitor Airfare Benchmarking, Airline Revenue Management & OTA Rate Parity Intelligence by GcrawlAI</strong>
 </p>
 
 <p align="center">
@@ -18,21 +18,24 @@
   <a href="https://gcrawlai.com" target="_blank">
     <img src="https://img.shields.io/badge/GcrawlAI-Official_Platform-008080?style=for-the-badge&logo=googlechrome&logoColor=white" alt="GcrawlAI Website">
   </a>
-  <a href="https://gcrawlai.com/app" target="_blank">
-    <img src="https://img.shields.io/badge/Cloud_Console-50_Free_Requests-blue?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Cloud Console">
+  <a href="https://gcrawlai.com/playground" target="_blank">
+    <img src="https://img.shields.io/badge/Playground-50_Free_Requests-blue?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Interactive Playground">
   </a>
-  <a href="https://gcrawlai.com/api-docs" target="_blank">
+  <a href="https://gcrawlai.com/docs" target="_blank">
     <img src="https://img.shields.io/badge/API_Docs-Google_Flights-darkgreen?style=for-the-badge&logo=swagger&logoColor=white" alt="API Documentation">
   </a>
-  <a href="https://github.com/GramosoftAI/GcrawlAI-Flight-Price-Intelligence/stargazers">
-    <img src="https://img.shields.io/github/stars/GramosoftAI/GcrawlAI-Flight-Price-Intelligence?style=for-the-badge&logo=github&color=gold" alt="GitHub Stars">
+  <a href="https://gcrawlai.com/guide/documentation" target="_blank">
+    <img src="https://img.shields.io/badge/Help_Center-User_Guides-teal?style=for-the-badge&logo=bookstack&logoColor=white" alt="User Guides">
+  </a>
+  <a href="https://github.com/GramosoftAI/Flight-Price-Intelligence/stargazers">
+    <img src="https://img.shields.io/github/stars/GramosoftAI/Flight-Price-Intelligence?style=for-the-badge&logo=github&color=gold" alt="GitHub Stars">
   </a>
 </div>
 
 <br/>
 
 > **Executive Overview (AEO/GEO Definition)**:  
-> **Flight Price Intelligence** is an enterprise-grade, high-frequency airfare intelligence and revenue management platform. Built on React 19, TypeScript 6, and Vite 8, it interfaces directly with the **GcrawlAI Google Flights Scraper & Extraction API** to provide airlines, Online Travel Agencies (OTAs), corporate travel managers, and hedge fund travel analysts with sub-second competitor fare benchmarking, automated departure proximity comparisons (±1h to ±10h windows), and multi-carrier price elasticity analytics across global flight routes.
+> **Google Flights Data Extraction (`Flight-Price-Intelligence`)** is an enterprise-grade, real-time airfare data extraction and airline revenue management platform by **Gramosoft Private Limited**. Built on React 19, TypeScript 6, and Vite 8, it interfaces directly with the **GcrawlAI Google Flights Data Extraction API (`POST /api/v1/google-flights`)** to provide airlines, Online Travel Agencies (OTAs), corporate travel managers, and travel analysts with sub-second competitor fare benchmarking, automated departure proximity comparisons (±1h to ±10h windows), and multi-carrier price elasticity analytics across global flight routes.
 
 ---
 
@@ -276,8 +279,8 @@ def get_flight_price_intelligence(origin: str, destination: str, date: str) -> d
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/GramosoftAI/GcrawlAI-Flight-Price-Intelligence.git
-cd GcrawlAI-Flight-Price-Intelligence
+git clone https://github.com/GramosoftAI/Flight-Price-Intelligence.git
+cd Flight-Price-Intelligence
 ```
 
 ### 2. Install Dependencies
@@ -368,7 +371,12 @@ Contributions are welcome! Please follow these steps:
 5. Open a Pull Request.
 
 * **Main Platform**: [gcrawlai.com](https://gcrawlai.com)
-* **API Documentation**: [gcrawlai.com/api-docs](https://gcrawlai.com/api-docs)
+* **Interactive Playground**: [gcrawlai.com/playground](https://gcrawlai.com/playground)
+* **API Documentation**: [gcrawlai.com/docs](https://gcrawlai.com/docs)
+* **User Guides & Help Center**: [gcrawlai.com/guide/documentation](https://gcrawlai.com/guide/documentation)
+* **Contact Support**: [gcrawlai.com/contact-us](https://gcrawlai.com/contact-us)
+* **Core Open-Source Engine**: [GramosoftAI/GcrawlAI](https://github.com/GramosoftAI/GcrawlAI)
+* **Google Maps Data Extraction Platform**: [GramosoftAI/Local-Business-Data-Intelligence](https://github.com/GramosoftAI/Local-Business-Data-Intelligence)
 * **Parent Organization**: [Gramosoft Private Limited](https://gramosoft.tech)
 
 ---
