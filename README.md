@@ -18,11 +18,14 @@
   <a href="https://gcrawlai.com" target="_blank">
     <img src="https://img.shields.io/badge/GcrawlAI-Official_Platform-008080?style=for-the-badge&logo=googlechrome&logoColor=white" alt="GcrawlAI Website">
   </a>
-  <a href="https://gcrawlai.com/app" target="_blank">
-    <img src="https://img.shields.io/badge/Cloud_Console-50_Free_Requests-blue?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Cloud Console">
+  <a href="https://gcrawlai.com/playground" target="_blank">
+    <img src="https://img.shields.io/badge/Playground-50_Free_Requests-blue?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Interactive Playground">
   </a>
-  <a href="https://gcrawlai.com/api-docs" target="_blank">
+  <a href="https://gcrawlai.com/docs" target="_blank">
     <img src="https://img.shields.io/badge/API_Docs-Google_Flights-darkgreen?style=for-the-badge&logo=swagger&logoColor=white" alt="API Documentation">
+  </a>
+  <a href="https://gcrawlai.com/guide/documentation" target="_blank">
+    <img src="https://img.shields.io/badge/Help_Center-User_Guides-teal?style=for-the-badge&logo=bookstack&logoColor=white" alt="User Guides">
   </a>
   <a href="https://github.com/GramosoftAI/Flight-Price-Intelligence/stargazers">
     <img src="https://img.shields.io/github/stars/GramosoftAI/Flight-Price-Intelligence?style=for-the-badge&logo=github&color=gold" alt="GitHub Stars">
@@ -368,7 +371,10 @@ Contributions are welcome! Please follow these steps:
 5. Open a Pull Request.
 
 * **Main Platform**: [gcrawlai.com](https://gcrawlai.com)
-* **API Documentation**: [gcrawlai.com/api-docs](https://gcrawlai.com/api-docs)
+* **Interactive Playground**: [gcrawlai.com/playground](https://gcrawlai.com/playground)
+* **API Documentation**: [gcrawlai.com/docs](https://gcrawlai.com/docs)
+* **User Guides & Help Center**: [gcrawlai.com/guide/documentation](https://gcrawlai.com/guide/documentation)
+* **Contact Support**: [gcrawlai.com/contact-us](https://gcrawlai.com/contact-us)
 * **Core Open-Source Engine**: [GramosoftAI/GcrawlAI](https://github.com/GramosoftAI/GcrawlAI)
 * **Google Maps Data Extraction Platform**: [GramosoftAI/Local-Business-Data-Intelligence](https://github.com/GramosoftAI/Local-Business-Data-Intelligence)
 * **Parent Organization**: [Gramosoft Private Limited](https://gramosoft.tech)
